@@ -1,3 +1,4 @@
+```mermaid
 flowchart TD
     A[Stage 1: Initial Scan<br>${UUID}.toml] --> B[Stage 2: Size Grouping<br>${UUID}.toml]
 
