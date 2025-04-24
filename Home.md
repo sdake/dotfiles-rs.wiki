@@ -1,13 +1,13 @@
 ```mermaid
 flowchart TD
-    A[Stage 1: Initial Scan<br>${UUID}.toml] --> B[Stage 2: Size Grouping<br>${UUID}.toml]
+    A[Stage 1: Initial Scan<br>$UUID.toml] --> B[Stage 2: Size Grouping<br>$UUID.toml]
 
-    B -->|unique_by_size| C[Stage 3: Unique by Size<br>${UUID}.toml]
-    B -->|potential_duplicate| D[Stage 4: Duplicate Groups<br>${UUID}.toml]
+    B -->|unique_by_size| C[Stage 3: Unique by Size<br>$UUID.toml]
+    B -->|potential_duplicate| D[Stage 4: Duplicate Groups<br>$UUID.toml]
 
     D -->|Hash Processing| D
 
-    C -->|Reference to original file| E[Stage 5: Final Storage<br>${HASH}.toml]
+    C -->|Reference to original file| E[Stage 5: Final Storage<br>$HASH.toml]
     D -->|Reference to original files| E
 
     E --> F[Stage 6: Media Catalog<br>Database]
