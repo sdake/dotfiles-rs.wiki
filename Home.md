@@ -7,7 +7,7 @@ flowchart TD
 
     D -->|Hash Processing| D
 
-    C -->|Reference to original file| E[Stage 5: Final Storage<br>$HASH.toml]
+    C -->|Lazy Hashing| E[Stage 5: Final Storage<br>$HASH.toml]
     D -->|Reference to original files| E
 
     E --> F[Stage 6: Media Catalog<br>Database]
